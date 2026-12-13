@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Deep — three nights over a glowing trench</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d2233; height: 100%; }
+  body { display: grid; place-items: center; font-family: Georgia, "Times New Roman", serif; }
+  #wrap { width: min(100vw, calc(100vh * 1.6)); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 50px rgba(2, 12, 20, .6); background: #16283f; }
+  .sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Lanternfall Deep fishing game"></canvas>
+  <p class="sr" id="status" role="status">Lanternfall Deep. Hold Space to charge a cast,
+  release to throw the lantern lure, steer it down with A, D, W and S, press Space
+  when a fish bites, then hold and release to keep line tension in the green.
+  Meet each night's coin quota, buy upgrades with B, and read the tide ledger with L.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
